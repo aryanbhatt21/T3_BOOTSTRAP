@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <nav class="navbar bg-dark navbar-expand-lg navbar-dark ">
+        <div class="container-fluid">
+            <div class="navbar-brand">
+                <img src="images (1).jpeg" height="100px" width="100px" class="rounded-circle">
+                Swiggy
+            </div>
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">HOME</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+            <li class="mt-3"><button class="btn btn-primary" data-bs-target="#m1" data-bs-toggle="modal">Login</button>
+            </li>
+
+        </div>
+        <div class="modal" id="m1">
+            <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title">Are You New?</h1>
+                        <button class="btn-close" bata-bs-dimiss="modal"></button>
+                    </div>
+                    <div class="modal-body">Then Register First</div>
+                    <div class="modal-footer">
+                        <button class="btn btn-success" data-bs-target="#m3" data-bs-toggle="modal">Login</button>
+                        <button class="btn btn-danger" data-bs-target="#m2" data-bs-toggle="modal">Register</button>
+                        <!-- "data-bs-dismiss" for close buttons -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal" id="m2">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title">Registration Form</h1>
+                        <button class="btn btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="#" class="was-validated" method="get">
+                            <label for="fn" class="form-label">First Name:</label>
+                            <input type="text" id="fn" required class="form-control" minlength="3" maxlength="12"
+                                placeholder="Enter Your First Name Here">
+                            <label for="ln" class="form-label">Last Name:</label>
+                            <input type="text" id="ln" required class="form-control" minlength="3" maxlength="12"
+                                placeholder="Enter Your Last Name Here">
+                            <label for="em" class="form-label">Email:</label>
+                            <input type="email" id="em" required class="form-control" placeholder="Enter email here">
+                            <label for="ps" class="form-label">Password:</label>
+                            <input type="password" required id="ps" class="form-control" placeholder="Enter Password">
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-success">Register</button>
+                        <button class="btn btn-info">Login</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="modal" id="m3">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title">Registration Form</h1>
+                        <button class="btn btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <form action="#" class="was-validated" method="get">
+                            <label for="fn" class="form-label">First Name:</label>
+                            <input type="text" id="fn" required class="form-control" minlength="3" maxlength="12"
+                                placeholder="Enter Your First Name Here">
+                            <label for="ln" class="form-label">Last Name:</label>
+                            <input type="text" id="ln" required class="form-control" minlength="3" maxlength="12"
+                                placeholder="Enter Your Last Name Here">
+                            <label for="em" class="form-label">Email:</label>
+                            <input type="email" id="em" required class="form-control" placeholder="Enter email here">
+                            <label for="ps" class="form-label">Password:</label>
+                            <input type="password" required id="ps" class="form-control" placeholder="Enter Password">
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-success">Register</button>
+                        <button class="btn btn-info">Login</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</body>
+
+</html>

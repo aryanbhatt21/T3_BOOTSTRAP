@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aryan Bhatt | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Devicon logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header id="home">
+    <nav class="navbar">
+      <a href="#home" class="logo">Aryan Bhatt</a>
+      <ul class="nav-links">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Project Details</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#recommendations">Recommendations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About Me -->
+    <section id="about" class="about-section">
+      <div class="profile-image">
+        <!-- Custom profile illustration -->
+        <svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="110" cy="110" r="105" fill="#eae8ff"/>
+          <circle cx="110" cy="77" r="38" fill="#6c63ff"/>
+          <path d="M35 190 Q40 125 110 125 Q180 125 185 190" fill="#6c63ff"/>
+          <circle cx="110" cy="110" r="105" fill="none" stroke="#6c63ff" stroke-width="5"/>
+          <text x="110" y="211" text-anchor="middle" font-size="12" fill="#5148d9">AB</text>
+        </svg>
+      </div>
+
+      <div class="about-content">
+        <h1>Hi, I'm <span class="profile-name">Aryan Bhatt</span></h1>
+        <p>
+          I am a Computer Engineering student interested in technology, electronics, and the Internet of Things (IoT).
+        </p>
+        <p>
+          I enjoy exploring how hardware and software work together to solve real-world problems. My interests include embedded systems, automation, drones, and innovative engineering solutions.
+        </p>
+        <p>
+          I believe in continuous learning and gaining practical experience through projects and experimentation.
+        </p>
+        <a href="#projects" class="primary-btn">Discover More</a>
+      </div>
+    </section>
+
+    <!-- Project Details -->
+    <section id="projects" class="section">
+      <h2>Project Details</h2>
+      <div class="project-container">
+        <div class="project-card">
+          <h3>Farmi - Smart Hydroponic System</h3>
+          <p>
+            An IoT-based indoor farming system using ESP32 and environmental sensors to monitor growing conditions and automate irrigation, lighting, and ventilation.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Smart Applicant Tracking System</h3>
+          <p>
+            An academic recruitment management system designed using Python and SQL to organize candidate applications, evaluate resumes, and manage recruitment stages.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A responsive single-page website developed using HTML, CSS, and JavaScript to present personal information, technical skills, projects, and recommendations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <h2>Technical Skills</h2>
+      <div class="skills-container">
+        <!-- Existing Skill 1 -->
+        <div class="skill-card">
+          <i class="devicon-html5-plain colored"></i>
+          <h3>HTML5</h3>
+          <p>Web Structure</p>
+        </div>
+
+        <!-- Existing Skill 2 -->
+        <div class="skill-card">
+          <i class="devicon-css3-plain colored"></i>
+          <h3>CSS3</h3>
+          <p>Web Styling</p>
+        </div>
+
+        <!-- New Skill 1 -->
+        <div class="skill-card">
+          <i class="devicon-python-plain colored"></i>
+          <h3>Python</h3>
+          <p>Programming</p>
+        </div>
+
+        <!-- New Skill 2 -->
+        <div class="skill-card">
+          <i class="devicon-javascript-plain colored"></i>
+          <h3>JavaScript</h3>
+          <p>Web Functionality</p>
+        </div>
+
+        <!-- New Skill 3 -->
+        <div class="skill-card">
+          <i class="devicon-arduino-plain colored"></i>
+          <h3>IoT &amp; Arduino</h3>
+          <p>Embedded Systems</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendations -->
+    <section id="recommendations" class="section">
+      <h2>Recommendations</h2>
+      <div id="recommendation-list" class="recommendation-container">
+        <div class="recommendation-card">
+          <p>
+            Aryan is curious and enthusiastic about learning new technologies. He approaches technical challenges with a willingness to explore and improve.
+          </p>
+        </div>
+
+        <div class="recommendation-card">
+          <p>
+            His interest in electronics and IoT reflects his passion for practical engineering. He enjoys understanding how different technologies work together.
+          </p>
+        </div>
+
+        <div class="recommendation-card">
+          <p>
+            Aryan demonstrates dedication towards learning and developing projects. His willingness to experiment makes him an enthusiastic learner.
+          </p>
+        </div>
+      </div>
+
+      <!-- Recommendation Form -->
+      <div class="recommendation-form">
+        <h3>Leave a Recommendation</h3>
+        <form id="recommendation-form">
+          <textarea id="new-recommendation" placeholder="Write your recommendation here..." required></textarea>
+          <button type="submit" class="primary-btn">Submit Recommendation</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Home Icon -->
+  <a href="#home" class="home-icon" aria-label="Go to Home">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="white">
+      <path d="M3 11L12 2L21 11H18.5V21H13.5V14H10.5V21H5.5V11Z"/>
+    </svg>
+  </a>
+
+  <!-- Success Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <h3>Thank You!</h3>
+      <p>Your recommendation has been added successfully.</p>
+      <button type="button" id="close-popup" class="primary-btn">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
